@@ -1,17 +1,10 @@
 class Project:
-    def __init__(
-        self,
-        title,
-        description,
-        due_date,
-        owner
-        
-    ):
+    def __init__(self, title, description, due_date, owner, tasks=None):
         self.title = title
         self.description = description
         self.due_date = due_date
         self.owner = owner
-        self.tasks = []
+        self.tasks = tasks if tasks is not None else []
 
     def add_task(self, task_title):
         if task_title not in self.tasks:
@@ -36,5 +29,5 @@ class Project:
             tasks=data.get("tasks", []),
         )
 
-    def __str__(self) -> str:
+    def __str__(self):
         return f"Project: {self.title} (Due: {self.due_date}) | Owner: {self.owner} | Tasks: {len(self.tasks)}"

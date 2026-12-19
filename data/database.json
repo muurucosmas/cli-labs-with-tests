@@ -1,0 +1,30 @@
+{
+  "users": [
+    {
+      "name": "Alice",
+      "email": "alice@example.com",
+      "projects": [
+        "CLI App"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "CLI App",
+      "description": "Task tracker",
+      "due_date": "2026-12-31",
+      "owner": "Alice",
+      "tasks": [
+        "Write tests"
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "title": "Write tests",
+      "project": "CLI App",
+      "assigned_to": "Alice",
+      "status": "complete"
+    }
+  ]
+}

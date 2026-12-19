@@ -2,15 +2,15 @@ from models.person import Person
 
 
 class User(Person):
-    def __init__(self, name, email):
+    def __init__(self, name, email,projects=None):
         super().__init__(name, email)
-        self.projects = []
+        self.projects = projects if projects is not None else []
 
     def add_project(self, project_title: str):
         if project_title not in self.projects:
             self.projects.append(project_title)
 
-    def to_dict(self) -> dict:
+    def to_dict(self):
         return {
             "name": self.name,
             "email": self.email,
