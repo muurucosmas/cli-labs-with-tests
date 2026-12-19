@@ -27,3 +27,14 @@ project-management-cli/
     ├── test_project.py
     ├── test_task.py
     └── test_cli.py
+
+
+## Setup
+
+**Option 1: Using Pipenv**
+1. Install dependencies:
+   ```bash
+   pipenv install --dev
+
+###Activate the virtual environment:
+pipenv shell
